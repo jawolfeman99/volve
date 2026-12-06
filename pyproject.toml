@@ -19,6 +19,13 @@ classifiers = [
 license = "MIT"
 license-files = ["LICEN[CS]E*"]
 
+[project.optional-dependencies]
+test = ["pytest"]
+
+[tool.pytest.ini_options]
+testpaths = ["test"]
+pythonpath = ["src"]
+
 [project.urls]
 Homepage = "https://github.com/chasemolenaar/volve/"
 Issues = "https://github.com/chasemolenaar/volve/issues"
