@@ -33,3 +33,8 @@ dev = ["volve[test]", "ruff", "mypy", "build"]
 pythonpath = ["src"]
 testpaths = ["test"]  # not mutants/, which mutmut fills with copies
 
+# Mutation testing, run by hand, not in CI: uvx --with pytest --with numpy --with pandas mutmut run
+[tool.mutmut]
+source_paths = ["src/volve/fire/"]
+also_copy = ["src/", "examples/", "docs/"]
+pytest_add_cli_args_test_selection = ["test/"]

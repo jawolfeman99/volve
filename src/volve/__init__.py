@@ -6,17 +6,35 @@ from .air.pod import Pod
 from .air.nom import Nom
 from .air.oh import Oh, o
 from .earth.nest import Indexer, IndexPath, MultiDimensional
+from .fire import (Condition, Edge, Graph, Label, Match, Node, NodeVar, Pattern, Rel, RelType,
+                   avg, collect, count, greatest, least, matches, total)
 
 __all__ = [
     "Agex",
     "AgexResult",
+    "avg",
+    "collect",
+    "Condition",
+    "count",
+    "Edge",
+    "Graph",
+    "greatest",
     "Indexer",
     "IndexPath",
+    "Label",
+    "least",
     "Logex",
+    "Match",
+    "matches",
     "MultiDimensional",
+    "Node",
+    "NodeVar",
     "Nom",
     "o",
     "Oh",
-    "Pod"
+    "Pattern",
+    "Pod",
+    "Rel",
+    "RelType",
+    "total"
 ]
-
