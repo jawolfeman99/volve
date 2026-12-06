@@ -7,6 +7,8 @@ Or    - Composite predicate for binary OR  expression (internal/branch node)
 Not   - Atomic    predicate for unary  NOT expression (internal/branch node)
 """
 
+from __future__ import annotations
+
 from abc import ABC, abstractmethod
 
 
